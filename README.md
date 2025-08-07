@@ -38,5 +38,5 @@ $ minikube delete
 
 Kubernetes Architecture
 <picture>
-	<img src="https://raw.githubusercontent.com/cyberpsychofc/Kubernetes/components-of-kubernetes.svg"/>
+	<img src="https://raw.githubusercontent.com/cyberpsychofc/Kubernetes/main/components-of-kubernetes.svg"/>
 </picture>
