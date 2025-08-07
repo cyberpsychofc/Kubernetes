@@ -35,3 +35,8 @@ To stop the cluster
 ```
 $ minikube delete
 ```
+
+Kubernetes Architecture
+<picture>
+	<img src="https://raw.githubusercontent.com/cyberpsychofc/Kubernetes/components-of-kubernetes.svg"/>
+</picture>
